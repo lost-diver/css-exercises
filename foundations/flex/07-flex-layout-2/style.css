@@ -16,6 +16,7 @@ body {
 
 .main {
   display: flex;
+  flex: 1;
 }
 
 .sidebar {
@@ -45,15 +46,23 @@ body {
   flex: 1;
   display: flex;
   flex-wrap: wrap;
+  padding: 48px;
 }
 
 .card {
+  width: 300px;
+  margin: 16px;
+  padding: 16px;
+  box-sizing: border-box;
   border: 1px solid #eee;
   box-shadow: 2px 4px 16px rgba(0,0,0,.06);
   border-radius: 4px;
 }
 
 .footer {
+  display: flex;
+  justify-content: center;
+  align-items: center;
   height: 72px;
   background: #eee;
   color: darkmagenta;
